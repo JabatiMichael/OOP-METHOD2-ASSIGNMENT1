@@ -1,2 +1,11 @@
-# OOP-METHOD2-ASSIGNMENT1
-This is an individual assignment for a library management using asyncio 
+# OOP METHOD 2
+    this repository contains my assignment about a library management system. 
+
+## LANGUAGE
+    - Python 
+
+## TOOLS 
+    - Visual studio code 
+
+## AUTHOR 
+    - Michael Jabati
